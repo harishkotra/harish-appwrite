@@ -1,7 +1,9 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: 'standalone', // Optimized for Appwrite Sites container environment
+  images: {
+    unoptimized: true, // Simplifies image handling for static exports/standalone
+  },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
